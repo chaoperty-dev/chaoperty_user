@@ -7590,7 +7590,7 @@ class _paymentSubV4InvAllState extends State<paymentSubV4InvAll>
     );
   }
 
-  static const int _maxSlipBytes = 1500 * 1000;
+  static const int _maxSlipBytes = 5000 * 1000;
   static const int _maxSlipPreviewPixels = 16 * 1000 * 1000;
   bool _isPickingSlip = false;
   bool _isCancellingPayment = false;
@@ -7707,8 +7707,8 @@ class _paymentSubV4InvAllState extends State<paymentSubV4InvAll>
     _isPickingSlip = true;
     final isEn = widget.cuslang == 'EN';
     final tooLarge = isEn
-        ? 'Image must not exceed 1,500 KB.'
-        : 'รูปต้องมีขนาดไม่เกิน 1,500 KB';
+        ? 'Image must not exceed 5,000 KB.'
+        : 'รูปต้องมีขนาดไม่เกิน 5,000 KB';
     DialogRoute<void>? processing;
 
     void showError(String message) {
@@ -9475,7 +9475,7 @@ class _paymentSubV4InvAllState extends State<paymentSubV4InvAll>
                                                 ),
                                                 const SizedBox(height: 4),
                                                 Text(
-                                                  "JPG, PNG (Max 1,500 KB)",
+                                                  "JPG, PNG (Max 5,000 KB)",
                                                   style: TextStyle(
                                                       color: Colors
                                                           .indigo.shade300,
